@@ -6,16 +6,16 @@ import ContactForm from '@/components/ContactForm.jsx';
 import SocialLinks from '@/components/SocialLinks.jsx';
 import PageHero from '@/components/PageHero.jsx';
 
-const opportunities = ['Junior Web Development', 'Full-Stack Development', 'Software Engineering', 'Technical Support and Automation', 'AI-Assisted Development'];
+const opportunities = ['Virtual Assistance and Operations Support', 'E-Commerce and Product Research', 'Data Entry and Quality Review', 'Real Estate Lead Management', 'SOPs and Workflow Automation'];
 
 function PremiumContactPage() {
   return (
     <>
       <Helmet>
         <title>Contact | Don Robert Dimasayao</title>
-        <meta name="description" content="Contact Don Robert Dimasayao for junior web development, full-stack development, technical support, automation, and AI-assisted development opportunities." />
+        <meta name="description" content="Contact Don Robert Dimasayao for virtual assistance, e-commerce operations, data review, real estate lead support, and workflow automation opportunities." />
       </Helmet>
-      <PageHero index="04" eyebrow="CONTACT" title="Let’s start a" accent="conversation." description="I'm open to junior developer opportunities, technical collaborations, and roles where I can contribute, learn from experienced professionals, and continue building practical software." />
+      <PageHero index="04" eyebrow="CONTACT" title="Let’s start a" accent="conversation." description="I’m interested in remote VA and operations roles where I can support your team with accurate records, organized tasks, clear documentation, and practical technical skills." />
 
       <section className="section-pad page-content contact-section">
         <div className="section-shell contact-layout">

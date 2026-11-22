@@ -11,8 +11,8 @@ function Footer() {
       <div className="section-shell">
         <div className="site-footer__cta">
           <div>
-            <p className="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
-            <h2>Let&apos;s build something<br /><span>useful together.</span></h2>
+            <p className="eyebrow">NEED SUPPORT FOR YOUR TEAM?</p>
+            <h2>Let&apos;s keep your<br /><span>operations moving.</span></h2>
           </div>
           <Link to="/contact" className="footer-cta" aria-label="Go to contact page">
             Start a conversation <ArrowUpRight aria-hidden="true" />

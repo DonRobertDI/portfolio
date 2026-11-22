@@ -2,22 +2,29 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowDown, ArrowRight, Brain, Code, Database } from 'lucide-react';
+import { ArrowDown, ArrowRight, Brain, ClipboardCheck, Database } from 'lucide-react';
 import ProjectCard from '@/components/ProjectCard.jsx';
 import { Reveal, reveal, stagger } from '@/components/PageTransition.jsx';
 
 const featuredProjects = [
   {
-    title: 'Anatomy Trainer',
-    description: 'An augmented reality learning system designed to help nursing students study human anatomy through interactive 3D models and learning activities.',
-    liveUrl: 'https://anatomytrainer.web.app/login',
-    demoCredentials: {
-      email: 'dimasayaodonrobert@gmail.com',
-      password: 'bqbqsa05'
-    },
-    technologies: ['Unity', 'C#', 'Vuforia', 'Firebase', 'Augmented Reality'],
-    features: ['Interactive 3D anatomy models', 'Augmented reality visualization', 'Learning modules and assessments', 'Student-focused educational interface']
-  },
+    "title": "Library Operations Training",
+    "description": "Illustrated SOPs and a training website I created while supporting e-commerce operations, helping teammates follow the ad research and creative production workflow.",
+    "liveUrl": "https://library-operations-training.vercel.app/",
+    "actionLabel": "View Training Site",
+    "technologies": [
+        "SOP Writing",
+        "Process Documentation",
+        "Team Training",
+        "Quality Checks"
+    ],
+    "features": [
+        "Step-by-step workflow instructions with screenshots",
+        "Product and competitor ad research",
+        "Localization and quality review checkpoints",
+        "A reference site for onboarding and recurring tasks"
+    ]
+},
   {
     title: 'AdFlow Studio — AI Campaign Automation',
     description: 'An end-to-end AI campaign production system that turns a submitted business brief into AI-generated advertising content, routes it through secure internal review, and produces a final branded campaign package.',
@@ -28,17 +35,17 @@ const featuredProjects = [
 ];
 
 const disciplines = [
-  { icon: Code, number: '01', title: 'Full-Stack Development', description: 'Frontend and backend development for practical web applications' },
-  { icon: Database, number: '02', title: 'Database & API Work', description: 'Database-backed systems, REST APIs, and workflow integrations' },
-  { icon: Brain, number: '03', title: 'AI-Assisted Automation', description: 'Automation scripts and AI-assisted workflows for real tasks' }
+  { icon: ClipboardCheck, number: '01', title: 'Virtual Assistance', description: 'E-commerce operations, lead records, organized files, and clear team updates' },
+  { icon: Database, number: '02', title: 'Data and Quality Review', description: 'Source comparison, accurate product information, annotation review, and consistent documentation' },
+  { icon: Brain, number: '03', title: 'Systems and Automation', description: 'Illustrated SOPs, training resources, website updates, and practical workflow automation' }
 ];
 
 function PremiumHomePage() {
   return (
     <>
       <Helmet>
-        <title>Don Robert Dimasayao | Junior Full-Stack Web Developer</title>
-        <meta name="description" content="Portfolio of Don Robert Dimasayao, a junior full-stack web developer building web applications, internal tools, automation scripts, API integrations, and AI-assisted solutions." />
+        <title>Don Robert Dimasayao | Virtual Assistant and Operations Support</title>
+        <meta name="description" content="Virtual assistant with experience in e-commerce operations, real estate lead management, data verification, SOP writing, and workflow automation." />
       </Helmet>
 
       <div className="home-page">
@@ -52,7 +59,7 @@ function PremiumHomePage() {
             <motion.div className="hero-copy" variants={stagger} initial="hidden" animate="visible">
               <motion.div className="hero-status" variants={reveal}>
                 <span aria-hidden="true" />
-                Available for junior developer opportunities
+                Open to virtual assistant opportunities
               </motion.div>
               <motion.p className="hero-kicker" variants={reveal}>HELLO, I&apos;M</motion.p>
               <motion.h1 id="hero-title" variants={reveal}>
@@ -61,11 +68,11 @@ function PremiumHomePage() {
               </motion.h1>
 
               <motion.div className="hero-intro" variants={reveal}>
-                <p className="hero-role">Junior Full-Stack<br />Web Developer</p>
+                <p className="hero-role">Virtual Assistant<br />Operations &amp; Data Support</p>
                 <div>
-                  <p>I build practical web applications, internal business tools, automation scripts, and AI-assisted solutions using modern frontend and backend technologies.</p>
+                  <p>I support remote teams with accurate records, e-commerce tasks, seller follow-ups, and clear documentation. My technical background helps me learn systems quickly and improve recurring workflows.</p>
                   <div className="hero-actions">
-                    <Link to="/projects" className="button-primary">View projects <ArrowRight aria-hidden="true" /></Link>
+                    <Link to="/experience" className="button-primary">View experience <ArrowRight aria-hidden="true" /></Link>
                     <Link to="/contact" className="button-secondary">Contact me</Link>
                   </div>
                 </div>
@@ -80,7 +87,7 @@ function PremiumHomePage() {
 
             <div className="hero-footnote">
               <span>PHILIPPINES / PHT</span>
-              <span>WEB DEVELOPMENT / AUTOMATION / AI</span>
+              <span>VIRTUAL ASSISTANCE / OPERATIONS / DATA</span>
             </div>
           </div>
         </section>
@@ -90,14 +97,14 @@ function PremiumHomePage() {
             <Reveal className="section-heading section-heading--split">
               <div>
                 <p className="eyebrow">01 / ABOUT</p>
-                <h2>Practical thinking.<br /><span>Purposeful builds.</span></h2>
+                <h2>Organized work.<br /><span>Careful follow-through.</span></h2>
               </div>
-              <p>I am a Computer Science graduate who enjoys turning real-world processes into functional and maintainable software. My experience includes full-stack development, database management, API integration, workflow automation, debugging, and responsive interface development.</p>
+              <p>I am a Cum Laude Computer Science graduate with experience in virtual assistance, e-commerce support, and AI content evaluation. I currently support real estate seller outreach through Smarter Contact and Slack, keeping lead information organized and coordinating approved replies.</p>
             </Reveal>
 
             <Reveal className="about-statement">
               <span className="about-statement__index">/ APPROACH</span>
-              <p>I have hands-on experience building full-stack web applications, internal business systems, automation tools, API integrations, and AI-assisted projects using technologies such as <strong>Laravel, PHP, JavaScript, React, Node.js, Express, MySQL, PostgreSQL, REST APIs, Git, and GitHub.</strong></p>
+              <p>I check information against its source, follow established procedures, and raise unclear cases with the right context. My work includes <strong>product uploads, competitor research, localization QA, lead tags and notes, and illustrated SOPs.</strong> I also build automation projects and update websites to support practical business workflows.</p>
             </Reveal>
 
             <div className="discipline-grid">

@@ -5,6 +5,24 @@ import PageHero from '@/components/PageHero.jsx';
 
 const projects = [
   {
+    "title": "Library Operations Training",
+    "description": "Illustrated SOPs and a training website I created while supporting e-commerce operations, helping teammates follow the ad research and creative production workflow.",
+    "liveUrl": "https://library-operations-training.vercel.app/",
+    "actionLabel": "View Training Site",
+    "technologies": [
+        "SOP Writing",
+        "Process Documentation",
+        "Team Training",
+        "Quality Checks"
+    ],
+    "features": [
+        "Step-by-step workflow instructions with screenshots",
+        "Product and competitor ad research",
+        "Localization and quality review checkpoints",
+        "A reference site for onboarding and recurring tasks"
+    ]
+},
+  {
     title: 'Anatomy Trainer',
     description: 'An augmented reality learning system created as a thesis project for nursing students. It provides interactive anatomy models and educational activities to support anatomy learning.',
     liveUrl: 'https://anatomytrainer.web.app/login',
@@ -64,9 +82,9 @@ function PremiumProjectsPage() {
     <>
       <Helmet>
         <title>Projects | Don Robert Dimasayao</title>
-        <meta name="description" content="Explore full-stack web development, automation, augmented reality, and internal business system projects by Don Robert Dimasayao." />
+        <meta name="description" content="Explore SOP training resources, workflow automation, data tools, and software projects by Don Robert Dimasayao." />
       </Helmet>
-      <PageHero index="01" eyebrow="PROJECTS" title="Selected" accent="work." description="A showcase of my work in full-stack web development, internal tools, automation, augmented reality, and data extraction systems" />
+      <PageHero index="01" eyebrow="PROJECTS" title="Selected" accent="work." description="Training resources and technical projects supporting repeatable workflows, organized data, and business operations" />
       <section className="section-pad page-content">
         <div className="section-shell project-grid">
           {projects.map((project, index) => <ProjectCard key={project.title} project={project} index={index} />)}

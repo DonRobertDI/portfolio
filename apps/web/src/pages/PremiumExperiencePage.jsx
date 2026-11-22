@@ -7,6 +7,19 @@ import { Reveal } from '@/components/PageTransition.jsx';
 
 const experiences = [
   {
+    "title": "Real Estate Virtual Assistant — SMS Outreach and Lead Management",
+    "organization": "RH Land & Realty",
+    "period": "Oct 2026 - Present",
+    "location": "Remote",
+    "description": "Support land seller outreach by reviewing replies, maintaining accurate lead records, and coordinating approved responses with the owner.",
+    "achievements": [
+        "Review seller conversations in Smarter Contact and maintain lead tags, notes, and statuses",
+        "Verify seller names, parcel details, and approved prices before sending saved replies",
+        "Share interested leads and conversation screenshots in the appropriate Slack threads",
+        "Relay approved responses and flag offers, pricing decisions, opt-outs, and unclear cases for the owner"
+    ]
+},
+  {
   "title": "AI Content Evaluator / Data Annotator",
   "organization": "Innodata via MCRI Global Corporation · Freelance",
   "period": "Aug 2026 - Oct 2026",
@@ -86,9 +99,9 @@ function PremiumExperiencePage() {
     <>
       <Helmet>
         <title>Experience and Education | Don Robert Dimasayao</title>
-        <meta name="description" content="Experience and education of Don Robert Dimasayao, covering virtual assistance, e-commerce operations, AI data annotation, and web development." />
+        <meta name="description" content="Experience and education of Don Robert Dimasayao, covering real estate virtual assistance, lead management, e-commerce operations, AI data annotation, and web development." />
       </Helmet>
-      <PageHero index="03" eyebrow="JOURNEY" title="Experience &" accent="education." description="My experience in virtual assistance, AI data annotation, and web development, alongside my education" />
+      <PageHero index="03" eyebrow="JOURNEY" title="Experience &" accent="education." description="My work in real estate lead management, e-commerce support, data review, and web development, alongside my education" />
       <div className="section-pad page-content"><div className="section-shell experience-layout">
         <TimelineSection index="01 / WORK" title="Professional Experience" entries={experiences} />
         <TimelineSection index="02 / STUDY" title="Education" icon={GraduationCap} entries={education} />
